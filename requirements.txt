@@ -1,0 +1,28 @@
+Case Study: Multiple Window
+
+Problem Statement:
+    Count all the links in “Create Rediffmail Account” of rediff application and handle multiple window.
+    Suggested site: https://www.rediff.com/
+
+Detailed Description:
+    Launch the browser
+    Enter the url "https://www.rediff.com"
+    Click on "Create Account" link
+    Validate “Create Rediffmail account” webpage is opened.
+    Find the total number of links in “Create Rediffmail account” webpage and print the links.
+    Click on "terms and conditions" link
+    Validate child window “Terms and Conditions” is opened.
+    Switch to the child window
+    Get the title of the child window
+    Validate the title of the child window with the expected title.
+    Close the child window
+    Switch to the parent window (“Create Rediffmail account” webpage)
+    Close the browser
+
+
+Key Automation Scope:
+    Handling multiple browsers Chrome/Firefox
+    Handling multiple windows
+    Handling various input controls like Text boxes, checkboxes
+    Locating elements precisely
+    Exception handling

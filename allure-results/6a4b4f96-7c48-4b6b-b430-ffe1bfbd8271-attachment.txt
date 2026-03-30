@@ -1,0 +1,83 @@
+Error during navigation: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.rediff.com/
+Call log:
+  - navigating to "https://www.rediff.com/", waiting until "domcontentloaded"
+
+    at C:\Users\2472500\OneDrive - Cognizant\Desktop\multipleWindow\tests\multipleWindow.spec.ts:12:24 {
+  name: 'Error',
+  Symbol(step): {
+    location: {
+      file: 'C:\\Users\\2472500\\OneDrive - Cognizant\\Desktop\\multipleWindow\\tests\\multipleWindow.spec.ts',
+      line: 12,
+      column: 24
+    },
+    category: 'pw:api',
+    title: 'Navigate to "/"',
+    apiName: 'page.goto',
+    params: {
+      url: 'https://www.rediff.com',
+      waitUntil: 'domcontentloaded',
+      timeout: 60000
+    },
+    group: undefined,
+    stepId: 'pw:api@86',
+    boxedStack: undefined,
+    steps: [],
+    attachmentIndices: [],
+    info: TestStepInfoImpl {
+      annotations: [],
+      _testInfo: [TestInfoImpl],
+      _stepId: 'pw:api@86',
+      _title: 'Navigate to "/"',
+      _parentStep: [TestStepInfoImpl],
+      skip: [Function (anonymous)]
+    },
+    complete: [Function: complete],
+    endWallTime: 1773724094788,
+    error: {
+      message: 'Error: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.rediff.com/\n' +
+        'Call log:\n' +
+        '\x1B[2m  - navigating to "https://www.rediff.com/", waiting until "domcontentloaded"\x1B[22m\n',
+      stack: 'Error: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.rediff.com/\n' +
+        'Call log:\n' +
+        '\x1B[2m  - navigating to "https://www.rediff.com/", waiting until "domcontentloaded"\x1B[22m\n' +
+        '\n' +
+        '    at C:\\Users\\2472500\\OneDrive - Cognizant\\Desktop\\multipleWindow\\tests\\multipleWindow.spec.ts:12:24',
+      cause: undefined
+    }
+  }
+}
+Test failed during execution: browserContext.waitForEvent: Test timeout of 30000ms exceeded.
+    at C:\Users\2472500\OneDrive - Cognizant\Desktop\multipleWindow\tests\multipleWindow.spec.ts:57:25 {
+  Symbol(step): {
+    location: {
+      file: 'C:\\Users\\2472500\\OneDrive - Cognizant\\Desktop\\multipleWindow\\tests\\multipleWindow.spec.ts',
+      line: 57,
+      column: 25
+    },
+    category: 'pw:api',
+    title: 'Wait for event "page"',
+    apiName: 'browserContext.waitForEvent',
+    params: { info: [Object] },
+    group: undefined,
+    stepId: 'pw:api@104',
+    boxedStack: undefined,
+    steps: [],
+    attachmentIndices: [],
+    info: TestStepInfoImpl {
+      annotations: [],
+      _testInfo: [TestInfoImpl],
+      _stepId: 'pw:api@104',
+      _title: 'Wait for event "page"',
+      _parentStep: [TestStepInfoImpl],
+      skip: [Function (anonymous)]
+    },
+    complete: [Function: complete],
+    endWallTime: 1773724125314,
+    error: {
+      message: 'Error: browserContext.waitForEvent: Test timeout of 30000ms exceeded.',
+      stack: 'Error: browserContext.waitForEvent: Test timeout of 30000ms exceeded.\n' +
+        '    at C:\\Users\\2472500\\OneDrive - Cognizant\\Desktop\\multipleWindow\\tests\\multipleWindow.spec.ts:57:25',
+      cause: undefined
+    }
+  }
+}

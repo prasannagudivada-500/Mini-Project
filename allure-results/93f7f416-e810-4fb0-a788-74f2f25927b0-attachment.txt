@@ -1,0 +1,83 @@
+Test failed during execution: ExpectError: expect(page).toHaveURL(expected) failed
+
+Expected pattern: /Rediffmail/
+Received string:  "https://register.rediff.com/register/register.php?FormName=user_details"
+Timeout: 15000ms
+
+Call log:
+  - Expect "toHaveURL" with timeout 15000ms
+    18 × unexpected value "https://register.rediff.com/register/register.php?FormName=user_details"
+
+    at C:\Users\2472500\OneDrive - Cognizant\Desktop\multipleWindow\tests\multipleWindow.spec.ts:34:32 {
+  matcherResult: {
+    name: 'toHaveURL',
+    expected: /Rediffmail/,
+    message: '\x1B[2mexpect(\x1B[22m\x1B[31mpage\x1B[39m\x1B[2m).\x1B[22mtoHaveURL\x1B[2m(\x1B[22m\x1B[32mexpected\x1B[39m\x1B[2m)\x1B[22m failed\n' +
+      '\n' +
+      'Expected pattern: \x1B[32m/Rediffmail/\x1B[39m\n' +
+      'Received string:  \x1B[31m"https://register.rediff.com/register/register.php?FormName=user_details"\x1B[39m\n' +
+      'Timeout: 15000ms\n' +
+      '\n' +
+      'Call log:\n' +
+      '\x1B[2m  - Expect "toHaveURL" with timeout 15000ms\x1B[22m\n' +
+      '\x1B[2m    18 × unexpected value "https://register.rediff.com/register/register.php?FormName=user_details"\x1B[22m\n',
+    pass: false,
+    actual: 'https://register.rediff.com/register/register.php?FormName=user_details',
+    log: [
+      '  - Expect "toHaveURL" with timeout 15000ms',
+      '    18 × unexpected value "https://register.rediff.com/register/register.php?FormName=user_details"'
+    ],
+    timeout: 15000
+  },
+  Symbol(step): {
+    category: 'expect',
+    apiName: 'expect.toHaveURL',
+    title: 'Expect "toHaveURL"',
+    shortTitle: 'Expect "toHaveURL"',
+    params: { expected: /Rediffmail/ },
+    infectParentStepsWithError: undefined,
+    stepId: 'expect@89',
+    group: undefined,
+    boxedStack: undefined,
+    location: {
+      file: 'C:\\Users\\2472500\\OneDrive - Cognizant\\Desktop\\multipleWindow\\tests\\multipleWindow.spec.ts',
+      line: 34,
+      column: 32
+    },
+    steps: [],
+    attachmentIndices: [],
+    info: TestStepInfoImpl {
+      annotations: [],
+      _testInfo: [TestInfoImpl],
+      _stepId: 'expect@89',
+      _title: 'Expect "toHaveURL"',
+      _parentStep: undefined,
+      skip: [Function (anonymous)]
+    },
+    complete: [Function: complete],
+    endWallTime: 1773661479401,
+    error: {
+      message: 'Error: \x1B[2mexpect(\x1B[22m\x1B[31mpage\x1B[39m\x1B[2m).\x1B[22mtoHaveURL\x1B[2m(\x1B[22m\x1B[32mexpected\x1B[39m\x1B[2m)\x1B[22m failed\n' +
+        '\n' +
+        'Expected pattern: \x1B[32m/Rediffmail/\x1B[39m\n' +
+        'Received string:  \x1B[31m"https://register.rediff.com/register/register.php?FormName=user_details"\x1B[39m\n' +
+        'Timeout: 15000ms\n' +
+        '\n' +
+        'Call log:\n' +
+        '\x1B[2m  - Expect "toHaveURL" with timeout 15000ms\x1B[22m\n' +
+        '\x1B[2m    18 × unexpected value "https://register.rediff.com/register/register.php?FormName=user_details"\x1B[22m\n',
+      stack: 'Error: \x1B[2mexpect(\x1B[22m\x1B[31mpage\x1B[39m\x1B[2m).\x1B[22mtoHaveURL\x1B[2m(\x1B[22m\x1B[32mexpected\x1B[39m\x1B[2m)\x1B[22m failed\n' +
+        '\n' +
+        'Expected pattern: \x1B[32m/Rediffmail/\x1B[39m\n' +
+        'Received string:  \x1B[31m"https://register.rediff.com/register/register.php?FormName=user_details"\x1B[39m\n' +
+        'Timeout: 15000ms\n' +
+        '\n' +
+        'Call log:\n' +
+        '\x1B[2m  - Expect "toHaveURL" with timeout 15000ms\x1B[22m\n' +
+        '\x1B[2m    18 × unexpected value "https://register.rediff.com/register/register.php?FormName=user_details"\x1B[22m\n' +
+        '\n' +
+        '    at C:\\Users\\2472500\\OneDrive - Cognizant\\Desktop\\multipleWindow\\tests\\multipleWindow.spec.ts:34:32',
+      cause: undefined
+    }
+  }
+}

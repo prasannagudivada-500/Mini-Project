@@ -1,0 +1,12 @@
+--- Test Run Started: 2026-03-17_12-17-59 ---
+
+Total links found: 5
+
+Link 1: [No Text / Icon Link]  -  https://m.rediff.com/
+Link 2: Rediff Home  -  https://m.rediff.com/
+Link 3: Sign In  -  https://mail.rediff.com/cgi-bin/login.cgi
+Link 4: terms and conditions  -  javascript:terms_win()
+Link 5: privacy policy  -  http://www.rediff.com/w3c/policy.html
+
+Child window title: Terms and Conditions
+--- Test Run Completed ---

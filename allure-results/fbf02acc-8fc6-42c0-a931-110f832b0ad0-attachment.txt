@@ -1,0 +1,12 @@
+--- Test Run Started: 2026-03-16_14-10-58 ---
+
+Total links found: 5
+
+Link 1: [Empty Text Link]
+Link 2: Rediff Home
+Link 3: Sign In
+Link 4: terms and conditions
+Link 5: privacy policy
+
+Child window title: Terms and Conditions
+--- Test Run Completed ---

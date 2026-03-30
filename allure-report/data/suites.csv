@@ -1,0 +1,2 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","7686","Rediff Create Account - Link Count and Window Handling","chromium","2026-03-25","passed","2026-03-25","Rediff Account Creation","multipleWindow.spec.ts","",""
